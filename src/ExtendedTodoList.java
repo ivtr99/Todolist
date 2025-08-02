@@ -191,6 +191,7 @@ public class ExtendedTodoList {
                 newStatus ? "COMPLETE" : "INCOMPLETE");
     }
 
+
     private static void deleteTask() throws SQLException {
         viewAllTasks();
         List<Task> tasks = TaskDao.getAllTasks();
